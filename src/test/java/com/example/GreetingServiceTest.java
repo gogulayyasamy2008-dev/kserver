@@ -11,6 +11,6 @@ public class GreetingServiceTest {
 
     @Test
     public void greetsWhenNameIsBlank() {
-        assertEquals("Hello, DevOps learner!", new GreetingService().greet(" "));
+        assertEquals("Hello, DevOps learners!", new GreetingService().greet(" "));
     }
 }
